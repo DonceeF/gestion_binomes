@@ -1,0 +1,45 @@
+[
+  {
+    "_id": "msg001",
+    "chatId": "chat001",
+    "senderId": "prof001",
+    "content": "Bonjour Alice et Bob, bienvenue dans le cours d'Informatique !",
+    "timestamp": "2025-12-23T10:00:00"
+  },
+  {
+    "_id": "msg002",
+    "chatId": "chat001",
+    "senderId": "student001",
+    "content": "Bonjour professeur, merci !",
+    "timestamp": "2025-12-23T10:05:00"
+  },
+  {
+    "_id": "msg003",
+    "chatId": "chat001",
+    "senderId": "student002",
+    "content": "Merci beaucoup !",
+    "timestamp": "2025-12-23T10:06:00"
+  },
+  {
+    "_id": "msg004",
+    "chatId": "chat002",
+    "senderId": "prof002",
+    "content": "Bienvenue Emma et Frank dans le cours de Mathématiques !",
+    "timestamp": "2025-12-23T11:00:00"
+  },
+  {
+    "_id": "msg005",
+    "chatId": "chat002",
+    "senderId": "student005",
+    "content": "Bonjour professeur !",
+    "timestamp": "2025-12-23T11:05:00"
+  },
+  {
+    "_id": "msg006",
+    "chatId": "chat002",
+    "senderId": "student006",
+    "content": "Merci !",
+    "timestamp": "2025-12-23T11:06:00"
+  }
+]
+

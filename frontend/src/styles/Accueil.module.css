@@ -1,0 +1,25 @@
+.accueil-container {
+  display: grid;
+  grid-template-columns: 15% 20% 1fr;
+  height: 100vh;
+  width: 100vw;
+  color: black;
+  overflow: hidden;
+}
+
+.sidebar {
+  background: #f0f0f0;
+  overflow-y: auto;
+  padding: 10px;
+}
+
+.groups {
+  background: #e5e5e5;
+  overflow-y: auto;
+  border-right: 1px solid #ddd;
+}
+
+.chat {
+  background: #ffffff;
+  overflow-y: auto;
+}

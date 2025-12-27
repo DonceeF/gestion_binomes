@@ -1,0 +1,19 @@
+[
+  {
+    "_id": "chat001",
+    "binomeId": "binome001",
+    "profId": "prof001",
+    "student1Id": "student001",
+    "student2Id": "student002",
+    "classeId": "classe001"
+  },
+  {
+    "_id": "chat002",
+    "binomeId": "binome002",
+    "profId": "prof002",
+    "student1Id": "student005",
+    "student2Id": "student006",
+    "classeId": "classe002"
+  }
+]
+

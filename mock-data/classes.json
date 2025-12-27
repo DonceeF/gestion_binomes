@@ -1,0 +1,15 @@
+[
+  {
+    "_id": "classe001",
+    "nom": "Informatique - Niveau 1",
+    "profId": "prof001",
+    "studentIds": ["student001", "student002", "student003", "student004"]
+  },
+  {
+    "_id": "classe002",
+    "nom": "Mathématiques - Niveau 1",
+    "profId": "prof002",
+    "studentIds": ["student005", "student006", "student007", "student008"]
+  }
+]
+

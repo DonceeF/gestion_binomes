@@ -1,0 +1,17 @@
+[
+  {
+    "_id": "binome001",
+    "student1Id": "student001",
+    "student2Id": "student002",
+    "classeId": "classe001",
+    "profId": "prof001"
+  },
+  {
+    "_id": "binome002",
+    "student1Id": "student005",
+    "student2Id": "student006",
+    "classeId": "classe002",
+    "profId": "prof002"
+  }
+]
+

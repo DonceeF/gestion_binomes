@@ -1,0 +1,122 @@
+[
+  {
+    "_id": "admin001",
+    "nom": "Admin",
+    "prenom": "System",
+    "email": "admin@example.com",
+    "role": "ADMIN",
+    "password": "$2a$10$N9qo8uLOickgx2ZMRZoMyeIjZAgcfl7p92ldGxad68LJZdL17lhWy",
+    "active": true,
+    "hadBinome": false
+  },
+  {
+    "_id": "prof001",
+    "nom": "Dupont",
+    "prenom": "Jean",
+    "email": "jean.dupont@example.com",
+    "role": "PROF",
+    "password": "$2a$10$N9qo8uLOickgx2ZMRZoMyeIjZAgcfl7p92ldGxad68LJZdL17lhWy",
+    "active": true,
+    "hadBinome": false,
+    "classeId": "classe001"
+  },
+  {
+    "_id": "prof002",
+    "nom": "Martin",
+    "prenom": "Marie",
+    "email": "marie.martin@example.com",
+    "role": "PROF",
+    "password": "$2a$10$N9qo8uLOickgx2ZMRZoMyeIjZAgcfl7p92ldGxad68LJZdL17lhWy",
+    "active": true,
+    "hadBinome": false,
+    "classeId": "classe002"
+  },
+  {
+    "_id": "student001",
+    "nom": "Bernard",
+    "prenom": "Alice",
+    "email": "alice.bernard@example.com",
+    "role": "STUDENT",
+    "password": "$2a$10$N9qo8uLOickgx2ZMRZoMyeIjZAgcfl7p92ldGxad68LJZdL17lhWy",
+    "active": true,
+    "hadBinome": true,
+    "classeId": "classe001"
+  },
+  {
+    "_id": "student002",
+    "nom": "Moreau",
+    "prenom": "Bob",
+    "email": "bob.moreau@example.com",
+    "role": "STUDENT",
+    "password": "$2a$10$N9qo8uLOickgx2ZMRZoMyeIjZAgcfl7p92ldGxad68LJZdL17lhWy",
+    "active": true,
+    "hadBinome": true,
+    "classeId": "classe001"
+  },
+  {
+    "_id": "student003",
+    "nom": "Petit",
+    "prenom": "Claire",
+    "email": "claire.petit@example.com",
+    "role": "STUDENT",
+    "password": "$2a$10$N9qo8uLOickgx2ZMRZoMyeIjZAgcfl7p92ldGxad68LJZdL17lhWy",
+    "active": true,
+    "hadBinome": false,
+    "classeId": "classe001"
+  },
+  {
+    "_id": "student004",
+    "nom": "Durand",
+    "prenom": "David",
+    "email": "david.durand@example.com",
+    "role": "STUDENT",
+    "password": "$2a$10$N9qo8uLOickgx2ZMRZoMyeIjZAgcfl7p92ldGxad68LJZdL17lhWy",
+    "active": true,
+    "hadBinome": false,
+    "classeId": "classe001"
+  },
+  {
+    "_id": "student005",
+    "nom": "Leroy",
+    "prenom": "Emma",
+    "email": "emma.leroy@example.com",
+    "role": "STUDENT",
+    "password": "$2a$10$N9qo8uLOickgx2ZMRZoMyeIjZAgcfl7p92ldGxad68LJZdL17lhWy",
+    "active": true,
+    "hadBinome": true,
+    "classeId": "classe002"
+  },
+  {
+    "_id": "student006",
+    "nom": "Simon",
+    "prenom": "Frank",
+    "email": "frank.simon@example.com",
+    "role": "STUDENT",
+    "password": "$2a$10$N9qo8uLOickgx2ZMRZoMyeIjZAgcfl7p92ldGxad68LJZdL17lhWy",
+    "active": true,
+    "hadBinome": true,
+    "classeId": "classe002"
+  },
+  {
+    "_id": "student007",
+    "nom": "Laurent",
+    "prenom": "Grace",
+    "email": "grace.laurent@example.com",
+    "role": "STUDENT",
+    "password": "$2a$10$N9qo8uLOickgx2ZMRZoMyeIjZAgcfl7p92ldGxad68LJZdL17lhWy",
+    "active": true,
+    "hadBinome": false,
+    "classeId": "classe002"
+  },
+  {
+    "_id": "student008",
+    "nom": "Roux",
+    "prenom": "Henry",
+    "email": "henry.roux@example.com",
+    "role": "STUDENT",
+    "password": "$2a$10$N9qo8uLOickgx2ZMRZoMyeIjZAgcfl7p92ldGxad68LJZdL17lhWy",
+    "active": true,
+    "hadBinome": false,
+    "classeId": "classe002"
+  }
+]
